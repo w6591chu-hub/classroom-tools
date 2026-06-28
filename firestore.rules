@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /wordcloud_words/{document} {
+      // Demo only: public read/write for classroom testing.
+      // Do not use this for private student data or long-term public apps.
+      allow read, write: if true;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
