@@ -5,6 +5,7 @@
 ## 目前狀態
 
 - GitHub CLI 已登入
+- GitHub Pages 首頁：`index.html`
 - Obsidian vault 已建立
 - Firebase project 已設定：`my-teaching-tools-ccadf`
 - Firestore rules 已部署
@@ -13,6 +14,7 @@
 ## 主要檔案
 
 - `AGENTS.md`：Codex 專案規則與工作流程
+- `index.html`：GitHub Pages 首頁
 - `firestore.rules`：Firestore 安全規則
 - `firebase.json`：Firebase 專案設定
 - `.firebaserc`：Firebase project alias
